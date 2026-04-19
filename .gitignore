@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+*.sqlite
+*.sqlite-journal
+checkpoints.sqlite*
+credentials/
+.DS_Store
